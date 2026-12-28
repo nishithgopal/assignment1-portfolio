@@ -1,0 +1,289 @@
+/* Common styling for all portfolio pages */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6f9;
+    color: #263238;
+    line-height: 1.6;
+}
+
+.navbar {
+    background-color: #183153;
+    color: white;
+    min-height: 65px;
+    padding: 12px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    color: white;
+    text-decoration: none;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 22px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    padding: 7px 4px;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #9ed8ff;
+    border-bottom: 2px solid #9ed8ff;
+}
+
+.menu-button {
+    display: none;
+    padding: 7px 10px;
+    border: 1px solid white;
+    border-radius: 4px;
+    color: white;
+    background: transparent;
+    cursor: pointer;
+}
+
+.container {
+    width: 84%;
+    max-width: 1050px;
+    margin: 30px auto;
+}
+
+.hero {
+    text-align: center;
+    background: white;
+    padding: 55px 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.07);
+}
+
+.profile-circle {
+    width: 105px;
+    height: 105px;
+    margin: 0 auto 18px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #dceeff;
+    color: #183153;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.small-heading {
+    color: #3976a8;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.hero h1 {
+    margin: 8px 0;
+    font-size: 36px;
+}
+
+.hero h1 span {
+    color: #286da8;
+}
+
+.hero h2 {
+    margin-bottom: 15px;
+    color: #536575;
+    font-size: 19px;
+    font-weight: normal;
+}
+
+.intro {
+    max-width: 650px;
+    margin: 0 auto 22px;
+}
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.button {
+    display: inline-block;
+    border: none;
+    border-radius: 5px;
+    background: #286da8;
+    color: white;
+    padding: 10px 17px;
+    text-decoration: none;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.button:hover {
+    background: #183153;
+}
+
+.button-light {
+    background: white;
+    color: #286da8;
+    border: 1px solid #286da8;
+}
+
+.button-light:hover {
+    color: white;
+}
+
+.info-card {
+    background: white;
+    margin-top: 22px;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+}
+
+.info-card h2 {
+    color: #183153;
+    margin-bottom: 13px;
+    border-bottom: 1px solid #e1e7ee;
+    padding-bottom: 7px;
+}
+
+.info-card h3 {
+    margin: 7px 0 3px;
+    font-size: 17px;
+}
+
+.message {
+    margin-top: 12px;
+    color: #286da8;
+    font-weight: bold;
+}
+
+.page-content {
+    min-height: 65vh;
+}
+
+.page-title {
+    margin-bottom: 20px;
+    text-align: center;
+    color: #183153;
+}
+
+.detail-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 12px 0;
+    border-bottom: 1px solid #edf0f3;
+}
+
+.date-label {
+    color: #617180;
+    font-size: 14px;
+}
+
+.skill-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    list-style: none;
+}
+
+.skill-list li {
+    background: #e5f1fb;
+    color: #183153;
+    padding: 7px 13px;
+    border-radius: 5px;
+}
+
+.details-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.details-table th,
+.details-table td {
+    text-align: left;
+    padding: 11px;
+    border-bottom: 1px solid #e3e8ed;
+}
+
+.details-table th {
+    width: 32%;
+    color: #183153;
+    background: #f5f8fb;
+}
+
+.signature {
+    margin-top: 25px;
+}
+
+.contact-item {
+    margin: 13px 0;
+}
+
+.contact-item a {
+    color: #286da8;
+}
+
+footer {
+    margin-top: 35px;
+    padding: 16px;
+    text-align: center;
+    color: white;
+    background: #183153;
+}
+
+@media (max-width: 700px) {
+    .navbar {
+        flex-wrap: wrap;
+    }
+
+    .menu-button {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        gap: 12px;
+        padding: 15px 0 5px;
+    }
+
+    .nav-links.show {
+        display: flex;
+    }
+
+    .container {
+        width: 92%;
+    }
+
+    .hero h1 {
+        font-size: 29px;
+    }
+
+    .detail-row {
+        flex-direction: column;
+        gap: 2px;
+    }
+
+    .details-table th,
+    .details-table td {
+        display: block;
+        width: 100%;
+    }
+}

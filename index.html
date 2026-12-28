@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | Nishith Gopal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <a class="logo" href="index.html">My Portfolio</a>
+            <button class="menu-button" id="menuButton" type="button">☰ Menu</button>
+            <ul class="nav-links" id="navLinks">
+                <li><a class="active" href="index.html">Home</a></li>
+                <li><a href="resume.html">Resume</a></li>
+                <li><a href="biodata.html">Bio-data</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="hero">
+            <div class="profile-circle">NG</div>
+            <p class="small-heading">HELLO, WELCOME TO MY WEBSITE</p>
+            <h1>I am <span>Nishith Gopal</span></h1>
+            <h2>Engineering Student | Computer Science and Engineering</h2>
+            <p class="intro">
+                I am a 5th semester CSE student interested in programming and learning
+                new technologies. This website contains my resume, bio-data and contact details.
+            </p>
+            <div class="hero-buttons">
+                <a class="button" href="resume.html">View Resume</a>
+                <a class="button button-light" href="contact.html">Contact Me</a>
+            </div>
+        </section>
+
+        <section class="info-card">
+            <h2>About This Website</h2>
+            <p>
+                This is a simple multi-page personal website developed using HTML, CSS,
+                JavaScript and jQuery as part of the Web Technology Lab assignment.
+            </p><br>
+            <button class="button" id="welcomeButton" type="button">Click for a Welcome Message</button>
+            <p id="welcomeMessage" class="message"></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>© <span id="year"></span> Nishith Gopal | Personal Portfolio</p>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
